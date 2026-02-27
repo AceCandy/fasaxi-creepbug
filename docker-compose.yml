@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  fasaxi-creepbug:
+    build: .
+    image: fasaxi-creepbug
+    container_name: fasaxi-creepbug
+    environment:
+      # JavDB 登录凭证
+      - JAVDB_USERNAME=your_username
+      - JAVDB_PASSWORD=your_password
+      # MySQL 数据库配置
+      - DB_HOST=192.168.1.249
+      - DB_PORT=13306
+      - DB_USER=root
+      - DB_PASSWORD=your_db_password
+      - DB_NAME=embyboss
+      # 执行间隔（小时）
+      - CRAWL_INTERVAL=6
+    volumes:
+      # 持久化目录（包含 cookies、output、log）
+      - ./config:/app/config
+    restart: always
+

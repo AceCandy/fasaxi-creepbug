@@ -1,0 +1,35 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv
+venv/
+ENV/
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# 本地配置和敏感文件
+.env
+.cookies.json
+
+# 输出文件
+output/
+config/
+
+# 测试文件
+test_*.py
+debug_*.py
+
+# 其他
+*.md
+*.log
